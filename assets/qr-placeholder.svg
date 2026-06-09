@@ -1,0 +1,11 @@
+<svg width="220" height="220" viewBox="0 0 220 220" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="220" height="220" rx="18" fill="#FFFFFF"/>
+  <rect x="12" y="12" width="196" height="196" rx="12" stroke="#0A5B2D" stroke-width="6"/>
+  <g fill="#111111">
+    <path d="M32 32h48v48H32zM140 32h48v48h-48zM32 140h48v48H32z"/>
+    <path d="M44 44h24v24H44zM152 44h24v24h-24zM44 152h24v24H44z" fill="#FFFFFF"/>
+    <path d="M96 32h12v12H96zM120 32h12v24h-12zM96 56h24v12H96zM108 80h12v12h-12zM132 80h12v24h-12zM156 96h12v12h-12zM180 96h12v24h-12zM92 112h24v12H92zM128 116h12v12h-12zM152 128h36v12h-36zM92 140h12v36H92zM116 144h24v12h-24zM152 152h12v12h-12zM176 164h12v24h-12zM116 176h48v12h-48zM92 92h12v12H92zM56 96h24v12H56zM32 104h12v24H32z"/>
+  </g>
+  <rect x="68" y="94" width="84" height="32" rx="16" fill="#FFF4A7"/>
+  <text x="110" y="115" text-anchor="middle" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#064521">待替换</text>
+</svg>
