@@ -1,27 +1,21 @@
-# 有间补习社招募页
+# 有间补习社官网
 
-这是一个纯静态 H5 招募页面，可以直接部署到 Vercel、Cloudflare Pages、Netlify 或 GitHub Pages。
+这是一个纯静态官网页面，可直接部署到 Vercel、Cloudflare Pages、Netlify 或 GitHub Pages。
 
-## 修改报名链接
+## 页面结构
 
-打开 `script.js`，把：
+- `index.html`：官网主体结构，已按首页、师资与喜报、价格与优惠、教学点与服务区域、学员好评、联系我们分区。
+- `styles.css`：整体视觉与响应式布局。
+- `script.js`：年份更新和导航高亮。
 
-```js
-const FORM_URL = "https://example.com/replace-with-your-form";
-```
+## 后续替换位置
 
-替换成真实问卷地址。
+- 教员名单与图片：替换 `index.html` 中“师资与喜报”区块的占位卡片。
+- 价格与优惠：替换 `index.html` 中“价格与优惠”区块的 `价格位`、活动位和说明位。
+- 客服微信二维码：替换 `assets/qr-placeholder.svg` 或直接在 `index.html` 中改成你的实际二维码图片。
+- 公众号二维码：替换“公众号关注”区块里的二维码图片。
 
-如果已经有真实二维码，把 `assets/qr-placeholder.svg` 替换为真实二维码图片，并在 `index.html` 中修改图片文件名即可。
+## 本地预览
 
-## 部署到 Vercel
-
-1. 登录 Vercel。
-2. 新建 Project。
-3. 上传或连接这个文件夹。
-4. Framework Preset 选择 `Other`。
-5. Build Command 留空。
-6. Output Directory 留空或填 `.`。
-7. Deploy。
-
-页面是纯静态资源，100 人同时访问没有压力。
+如果你已经有本地静态服务器，直接打开 `index.html` 即可。
+如果需要发布，只要把整个文件夹上传到你的托管平台即可。
